@@ -20,8 +20,6 @@ Download the repository ZIP from GitHub or clone it, then open a terminal in the
 python -m pip install -r requirements.txt
 jupyter notebook PAAD_final_figures.ipynb
 ```
-
-Run all cells from top to bottom. The notebook displays its figures and comparison table; it does not write additional result files.
 =======
 # PAAD-sta370final
 >>>>>>> 90fadbf1ff7fd44ffa4dfa0f95040373eebb6289
